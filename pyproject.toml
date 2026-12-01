@@ -22,7 +22,7 @@ dependencies = [
     "torch",
     "pandas",
     "picsl_c3d",
-    "picsl_greedy===0.0.6",
+    "picsl_greedy",
     "pybids",
     "nibabel",
     "nilearn",
